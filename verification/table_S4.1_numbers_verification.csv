@@ -1,0 +1,199 @@
+﻿Study ID (Table S4.1),Source PDF (old id),Number,Text layer,OCR,Page image (visual),Status
+SP01,S01,2018,yes,yes,,verified: text layer + OCR
+SP01,S01,2026,no,no,,"not printed in this PDF: year of the 2026 retrospective, a different document"
+S03,S04,215,yes,yes,yes,verified: page image (visual)
+S03,S04,218,no,no,yes,verified: page image (visual)
+S03,S04,346,no,no,yes,verified: page image (visual)
+S03,S04,430,no,no,yes,verified: page image (visual)
+S03,S04,436,no,no,,"not printed in this PDF: sum of printed parts (218 + 218), computed for this review"
+S04,S05,0.65,yes,not run,,verified: text layer
+S04,S05,0.68,yes,not run,,verified: text layer
+S04,S05,0.69,yes,not run,,verified: text layer
+S04,S05,0.72,yes,not run,,verified: text layer
+S05,S06,96.92,yes,not run,,verified: text layer
+S05,S06,96.93,yes,not run,,verified: text layer
+S07,S08,"1,450",no,no,,"not printed in this PDF: sum of printed table rows, computed for this review"
+S07,S08,"1,584",yes,yes,,verified: text layer + OCR
+S08,S09,08,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S08,S09,"1,230",yes,yes,,verified: text layer + OCR
+S08,S09,"10,000",no,no,,"not printed in this PDF: printed as ""10k"" in the paper"
+S08,S09,"12,574",yes,yes,,verified: text layer + OCR
+S08,S09,"15,159",yes,yes,,verified: text layer + OCR
+S08,S09,"2,167",yes,yes,,verified: text layer + OCR
+S08,S09,"20,207",no,no,,"not printed in this PDF: sum computed for this review (15,159 + 5,048)"
+S08,S09,"20,213",yes,yes,,verified: text layer + OCR
+S08,S09,"5,048",no,no,,"not printed in this PDF: printed in Alatawi et al., a different document"
+S08,S09,"5,054",yes,yes,,verified: text layer + OCR
+S08,S09,"5,472",yes,yes,,verified: text layer + OCR
+S08,S09,"9,133",yes,yes,,verified: text layer + OCR
+S10,S11,"1,221",no,no,,not printed in this PDF: sum computed for this review (976 + 245)
+S10,S11,"1,229",no,no,,"not printed in this PDF: printed in the source data article, a different document"
+S10,S11,15,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S10,S11,245,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S10,S11,3.1,yes,yes,,verified: text layer + OCR
+S10,S11,82,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S10,S11,976,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,26,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,29,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,39.5,no,no,,not printed in this PDF: harmonic mean computed for this review
+S11,S12,42.7,no,no,,not printed in this PDF: harmonic mean computed for this review
+S11,S12,51,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,53,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,54,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,56,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,64.0,no,no,,not printed in this PDF: harmonic mean computed for this review
+S11,S12,65.6,no,no,,not printed in this PDF: harmonic mean computed for this review
+S11,S12,70,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,81,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,82,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S11,S12,86,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S13,S17,0.001,no,no,,not printed in this PDF: computed from the confusion matrices for this review
+S13,S17,0.003,no,no,,not printed in this PDF: computed from the confusion matrices for this review
+S13,S17,0.011,no,no,,not printed in this PDF: computed from the confusion matrices for this review
+S13,S17,0.037,no,no,,not printed in this PDF: computed from the confusion matrices for this review
+S13,S17,0.9440,no,no,,not printed in this PDF: computed from the confusion matrices for this review
+S13,S17,0.9550,yes,yes,,verified: text layer + OCR
+S13,S17,"2,000",no,yes,,verified: OCR only
+S14,S18,100,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S14,S18,3.5,yes,yes,,verified: text layer + OCR
+S14,S18,94.2,yes,yes,,verified: text layer + OCR
+S14,S18,94.9,no,no,,not printed in this PDF: bound computed for this review
+S14,S18,97.3,yes,yes,,verified: text layer + OCR
+S14,S18,97.6,yes,yes,,verified: text layer + OCR
+S14,S18,97.8,yes,yes,,verified: text layer + OCR
+S15,S19,59.15,yes,not run,,verified: text layer
+S15,S19,68.47,yes,not run,,verified: text layer
+S15,S19,73.31,yes,not run,,verified: text layer
+S15,S19,81.28,yes,not run,,verified: text layer
+S15,S19,82.97,yes,not run,,verified: text layer
+S15,S19,83.94,yes,not run,,verified: text layer
+S15,S19,90.85,yes,not run,,verified: text layer
+S16,S20,"339,550",no,no,,"not printed in this PDF: sum of printed table rows, computed for this review"
+S16,S20,"340,343",yes,yes,,verified: text layer + OCR
+S16,S20,"4,086",yes,yes,,verified: text layer + OCR
+S16,S20,"4,629",yes,yes,,verified: text layer + OCR
+S16,S20,533,no,no,,"not printed in this PDF: sum of printed table rows, computed for this review"
+S16,S20,543,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S17,S21,07,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S17,S21,"10,000",yes,yes,,verified: text layer + OCR
+S17,S21,"4,542",yes,yes,,verified: text layer + OCR
+S17,S21,"5,000",yes,yes,,verified: text layer + OCR
+S17,S21,82.39,yes,yes,,verified: text layer + OCR
+S17,S21,02,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S17,S21,87.5,yes,yes,,verified: text layer + OCR
+S17,S21,"17,162",no,no,,not printed in this PDF: count in the file examined
+S17,S21,"17,164",yes,yes,,verified: text layer + OCR
+S17,S21,"7,090",no,no,,not printed in this PDF: count in the file examined
+S17,S21,"8,311",no,no,,not printed in this PDF: count in the file examined
+S17,S21,"8,313",yes,yes,,verified: text layer + OCR
+S18,S22,"115,472",yes,yes,,verified: text layer + OCR
+S18,S22,"15,000",yes,yes,,verified: text layer + OCR
+S18,S22,19,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S18,S22,"21,953",yes,yes,,verified: text layer + OCR
+S18,S22,"25,233",yes,yes,,verified: text layer + OCR
+S18,S22,"32,158",yes,yes,,verified: text layer + OCR
+S18,S22,35,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S18,S22,"38,219",yes,yes,,verified: text layer + OCR
+S18,S22,"41,185",yes,yes,,verified: text layer + OCR
+S18,S22,"57,391",no,no,,not printed in this PDF: sum computed for this review
+S18,S22,"57,392",yes,yes,,verified: text layer + OCR
+S18,S22,"58,405",yes,yes,,verified: text layer + OCR
+S18,S22,"60,172",yes,yes,,verified: text layer + OCR
+S18,S22,"68,286",yes,yes,,verified: text layer + OCR
+S18,S22,"7,487",yes,yes,,verified: text layer + OCR
+S18,S22,"7,500",yes,yes,,verified: text layer + OCR
+S18,S22,"7,513",yes,yes,,verified: text layer + OCR
+S18,S22,"70,377",no,no,,not printed in this PDF: sum computed for this review
+S18,S22,"99,590",yes,yes,,verified: text layer + OCR
+S22,S26,"5,052",no,no,,"not printed in this PDF: sum of printed class counts (3,166 + 1,355 + 531), computed for this review"
+S22,S26,"5,053",yes,yes,,verified: text layer + OCR
+S23,S27,"2,999",no,no,,"not printed in this PDF: sum of confusion-matrix cells, computed for this review"
+S23,S27,27,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S23,S27,"29,326",yes,yes,,verified: text layer + OCR
+S23,S27,"3,002",no,no,,"not printed in this PDF: sum of confusion-matrix cells, computed for this review"
+S23,S27,"31,093",yes,yes,,verified: text layer + OCR
+S23,S27,"57,391",yes,yes,,verified: text layer + OCR
+S23,S27,"60,419",no,no,,not printed in this PDF: sum computed for this review
+S23,S27,96.2,yes,yes,,verified: text layer + OCR
+S23,S27,96.4,yes,yes,,verified: text layer + OCR
+S23,S27,96.6,yes,yes,,verified: text layer + OCR
+S24,S28,64,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S24,S28,67.8,no,no,,not printed in this PDF: harmonic mean computed for this review
+S24,S28,81,yes,no,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S24,S28,82.0,no,no,,not printed in this PDF: harmonic mean computed for this review
+S24,S28,85,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S24,S28,86.7,no,no,,not printed in this PDF: harmonic mean computed for this review
+S25,S29,25,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S13,S17,13,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S13,S17,15,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S13,S17,19,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S13,S17,2019,yes,yes,,verified: text layer + OCR
+S13,S17,2022,yes,yes,,verified: text layer + OCR
+S13,S17,23,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S09,S10,08,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S09,S10,"1,229",yes,yes,,verified: text layer + OCR
+S09,S10,"1,230",no,no,,"not printed in this PDF: printed in S08 and S12, different documents"
+S09,S10,12,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S09,S10,14,no,yes,yes,"verified: OCR of the page image, PDF p.3 (overview table is an image; the text layer has only ""14 days"" elsewhere); short number: weak evidence, not a proof of the cell"
+S09,S10,0.6,no,yes,yes,"verified: OCR of the page image, PDF p.3 (""Missing cells (%) 0.6%"")"
+S09,S10,118,no,yes,yes,"verified: OCR of the page image, PDF p.3 (""Duplicate rows 118"")"
+S09,S10,9.6,no,yes,yes,"verified: OCR of the page image, PDF p.3 (""Duplicate rows (%) 9.6%"")"
+S09,S10,0.04,yes,not run,,"verified: text layer, PDF p.6 (""removed duplicated rows (0.04%)""); Table S4.1 cites p.7 for this text"
+S12,S13,"1,473",no,no,,not printed in this PDF: calculated for this review from cell values read from the figures (as stated in Table S4.1)
+S12,S13,"1,480",no,no,,not printed in this PDF: calculated for this review from cell values read from the figures (as stated in Table S4.1)
+S12,S13,292,no,no,,not printed in this PDF: calculated for this review from cell values read from the figures (as stated in Table S4.1)
+S12,S13,98.98,no,no,,not printed in this PDF: calculated for this review from cell values read from the figures (as stated in Table S4.1)
+S12,S13,289,no,no,,not printed in this PDF: calculated for this review from cell values read from the figures (as stated in Table S4.1)
+S12,S13,98.30,no,no,,not printed in this PDF: calculated for this review from cell values read from the figures (as stated in Table S4.1)
+S29,S27,"21,802",yes,not run,,"verified: text layer of the S23 PDF, where it is printed for the 60,172-tweet English corpus (S29 prints 21,953)"
+S29,S27,"38,369",yes,not run,,"verified: text layer of the S23 PDF, where it is printed for the 60,172-tweet English corpus (S29 prints 38,219)"
+S29,S35,"60,171",no,no,,"not printed in this PDF: sum of 21,802 and 38,369 (S23 counts), computed for this review"
+SP03,S32,"1,058",yes,not run,,verified: text layer
+SP03,S32,"1,059",yes,not run,,verified: text layer
+SP03,S32,529,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+SP03,S32,"1,058",yes,not run,,verified: text layer
+SP03,S32,20,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+SP03,S32,80,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S27,S33,102,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,14,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,86,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,100,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,101,no,no,,"not printed in this PDF: derived from the printed accuracy, computed for this review"
+S27,S33,102,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,14,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,86,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,88,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S27,S33,98.04,yes,no,,verified: text layer
+S27,S33,99.02,yes,no,,verified: text layer
+S29,S35,17,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S29,S35,"21,953",yes,not run,,verified: text layer
+S29,S35,25,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S29,S35,"38,219",yes,not run,,verified: text layer
+S30,S36,"1,063",yes,not run,,verified: text layer
+S30,S36,"10,000",yes,not run,,verified: text layer
+S30,S36,100,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S30,S36,"5,000",yes,not run,,verified: text layer
+S30,S36,99.95,yes,not run,,verified: text layer
+S31,S37,"15,124",yes,yes,,verified: text layer + OCR
+S31,S37,"22,681",yes,yes,,verified: text layer + OCR
+S31,S37,"7,557",yes,yes,,verified: text layer + OCR
+S31,S37,0.9697,no,no,,not printed in this PDF: accuracy recomputed from the matrices for this review
+S31,S37,0.9719,no,no,,not printed in this PDF: accuracy recomputed from the matrices for this review
+S31,S37,0.9731,yes,yes,,verified: text layer + OCR
+S31,S37,0.9747,yes,yes,,verified: text layer + OCR
+S31,S37,0.9759,no,no,,not printed in this PDF: accuracy recomputed from the matrices for this review
+S31,S37,0.9764,yes,yes,,verified: text layer + OCR
+S31,S37,"1,782",yes,yes,,verified: text layer + OCR
+S31,S37,10,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S31,S37,"16,330",yes,no,,verified: text layer
+S31,S37,18,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S31,S37,"2,268",yes,yes,,verified: text layer + OCR
+S31,S37,"4,083",yes,yes,,verified: text layer + OCR
+S31,S37,72,yes,yes,,"verified: text layer + OCR (short number: weak evidence, not a proof of the cell)"
+S33,No14,"1,209",no,not run,,printed in S21 (different document); checked there
+S33,No14,"1,736",no,not run,,printed in S21 (different document); checked there
+S33,No14,"15,260",yes,not run,,verified: text layer
+S33,No14,"2,828",no,not run,,printed in S21 (different document); checked there
+S33,No14,21,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S33,No14,33,yes,not run,,"verified: text layer (short number: weak evidence, not a proof of the cell)"
+S33,No14,"5,773",no,not run,,printed in S21 (different document); checked there

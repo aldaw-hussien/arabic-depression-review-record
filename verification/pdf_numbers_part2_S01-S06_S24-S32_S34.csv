@@ -1,0 +1,211 @@
+Study ID,Source PDF (old id),Number,Text layer,OCR,Status
+S33,No14,0.62,yes,yes,verified (text layer + OCR)
+S33,No14,0.67,yes,yes,verified (text layer + OCR)
+S33,No14,0.69,yes,yes,verified (text layer + OCR)
+S33,No14,100,yes,yes,verified (text layer + OCR)
+S33,No14,112,no,no,"not in paper (derived/computed by review, see record)"
+S33,No14,"15,260",yes,yes,verified (text layer + OCR)
+S33,No14,150,yes,yes,verified (text layer + OCR)
+S33,No14,3.2,yes,yes,verified (text layer + OCR)
+S33,No14,3.3,yes,yes,verified (text layer + OCR)
+S33,No14,3.5,yes,yes,verified (text layer + OCR)
+S33,No14,"5,773",no,no,"not in paper (derived/computed by review, see record)"
+S33,No14,500,yes,yes,verified (text layer + OCR)
+S33,No14,70.63,yes,yes,verified (text layer + OCR)
+S33,No14,9.4,yes,yes,verified (text layer + OCR)
+SP01,S01,3.2,yes,yes,verified (text layer + OCR)
+SP01,S01,9.4,no,no,"not in paper (derived/computed by review, see record)"
+S01,S02,0.77,yes,yes,verified (text layer + OCR)
+S01,S02,"4,356",yes,yes,verified (text layer + OCR)
+S01,S02,"5,922",yes,yes,verified (text layer + OCR)
+S01,S02,"7,659",yes,yes,verified (text layer + OCR)
+S02,S03,"1,359",yes,yes,verified (text layer + OCR)
+S02,S03,"1,363",yes,yes,verified (text layer + OCR)
+S02,S03,"2,722",yes,yes,verified (text layer + OCR)
+S02,S03,55.2,yes,yes,verified (text layer + OCR)
+S02,S03,"7,000",no,no,"not in paper (derived/computed by review, see record)"
+S02,S03,87.5,yes,yes,verified (text layer + OCR)
+S03,S04,0.78,yes,yes,verified (text layer + OCR)
+S03,S04,"20,000",yes,yes,verified (text layer + OCR)
+S03,S04,218,no,no,"not in paper (derived/computed by review, see record)"
+S03,S04,346,no,no,"not in paper (derived/computed by review, see record)"
+S03,S04,436,no,no,"not in paper (derived/computed by review, see record)"
+S04,S05,0.65,yes,yes,verified (text layer + OCR)
+S04,S05,0.68,yes,yes,verified (text layer + OCR)
+S04,S05,0.69,yes,yes,verified (text layer + OCR)
+S04,S05,0.72,yes,yes,verified (text layer + OCR)
+S04,S05,"10,000",yes,yes,verified (text layer + OCR)
+S04,S05,200,yes,yes,verified (text layer + OCR)
+S04,S05,"3,000",yes,yes,verified (text layer + OCR)
+S04,S05,"7,000",yes,yes,verified (text layer + OCR)
+S05,S06,"1,000",yes,yes,verified (text layer + OCR)
+S05,S06,"1,400",yes,yes,verified (text layer + OCR)
+S05,S06,138,yes,yes,verified (text layer + OCR)
+S05,S06,"2,000",yes,yes,verified (text layer + OCR)
+S05,S06,"2,400",yes,no,text layer only
+S05,S06,"3,400",yes,yes,verified (text layer + OCR)
+S05,S06,"3,600",yes,yes,verified (text layer + OCR)
+S05,S06,"5,000",yes,yes,verified (text layer + OCR)
+S05,S06,"5,600",yes,yes,verified (text layer + OCR)
+S05,S06,"7,000",yes,yes,verified (text layer + OCR)
+S05,S06,96.07,yes,yes,verified (text layer + OCR)
+S05,S06,96.93,yes,yes,verified (text layer + OCR)
+S06,S07,"2,975",yes,yes,verified (text layer + OCR)
+S06,S07,"3,155",yes,yes,verified (text layer + OCR)
+S06,S07,"6,130",yes,yes,verified (text layer + OCR)
+S24,S28,"12,957",yes,yes,verified (text layer + OCR)
+S24,S28,"18,510",yes,yes,verified (text layer + OCR)
+S24,S28,"5,553",yes,yes,verified (text layer + OCR)
+S24,S28,67.8,no,no,"not in paper (derived/computed by review, see record)"
+S24,S28,82.0,no,no,"not in paper (derived/computed by review, see record)"
+S24,S28,86.7,no,no,"not in paper (derived/computed by review, see record)"
+S25,S29,"3,001",yes,yes,verified (text layer + OCR)
+S25,S29,"3,306",yes,yes,verified (text layer + OCR)
+S25,S29,"6,307",yes,yes,verified (text layer + OCR)
+SP02,S30,0.85,yes,yes,verified (text layer + OCR)
+SP02,S30,0.91,yes,yes,verified (text layer + OCR)
+SP02,S30,0.97,yes,yes,verified (text layer + OCR)
+SP02,S30,"10,000",no,no,"not in paper (derived/computed by review, see record)"
+SP02,S30,"3,000",yes,yes,verified (text layer + OCR)
+SP02,S30,3.2,no,no,"not in paper (derived/computed by review, see record)"
+SP02,S30,"7,000",yes,yes,verified (text layer + OCR)
+SP02,S30,9.4,no,no,"not in paper (derived/computed by review, see record)"
+S26,S31,14.5,yes,yes,verified (text layer + OCR)
+S26,S31,17.8,yes,yes,verified (text layer + OCR)
+S26,S31,29.6,yes,yes,verified (text layer + OCR)
+S26,S31,"3,424",yes,yes,verified (text layer + OCR)
+S26,S31,30.2,yes,yes,verified (text layer + OCR)
+S26,S31,33.3,yes,yes,verified (text layer + OCR)
+S26,S31,36.3,yes,yes,verified (text layer + OCR)
+S26,S31,38.2,yes,yes,verified (text layer + OCR)
+S26,S31,42.8,yes,yes,verified (text layer + OCR)
+S26,S31,77.6,yes,yes,verified (text layer + OCR)
+S26,S31,79.7,yes,yes,verified (text layer + OCR)
+S26,S31,83.3,yes,yes,verified (text layer + OCR)
+S26,S31,85.3,yes,yes,verified (text layer + OCR)
+S26,S31,87.5,yes,yes,verified (text layer + OCR)
+S26,S31,87.7,yes,yes,verified (text layer + OCR)
+SP03,S32,"1,058",yes,yes,verified (text layer + OCR)
+SP03,S32,"1,059",yes,no,text layer only
+SP03,S32,"18,522",yes,yes,verified (text layer + OCR)
+SP03,S32,3.2,no,no,"not in paper (derived/computed by review, see record)"
+SP03,S32,3.5,yes,yes,verified (text layer + OCR)
+SP03,S32,529,yes,yes,verified (text layer + OCR)
+SP03,S32,74.58,yes,no,text layer only
+SP03,S32,79.36,yes,yes,verified (text layer + OCR)
+SP03,S32,80.24,yes,yes,verified (text layer + OCR)
+SP03,S32,80.68,yes,yes,verified (text layer + OCR)
+SP03,S32,82.32,yes,yes,verified (text layer + OCR)
+SP03,S32,9.4,yes,yes,verified (text layer + OCR)
+S27,S33,0.97,yes,yes,verified (text layer + OCR)
+S27,S33,0.98,yes,yes,verified (text layer + OCR)
+S27,S33,1.0,no,no,"not in paper (derived/computed by review, see record)"
+S27,S33,100,yes,yes,verified (text layer + OCR)
+S27,S33,102,yes,yes,verified (text layer + OCR)
+S27,S33,99.02,yes,yes,verified (text layer + OCR)
+S28,S34,245,yes,yes,verified (text layer + OCR)
+S28,S34,81.12,yes,yes,verified (text layer + OCR)
+S28,S34,86.12,yes,yes,verified (text layer + OCR)
+S28,S34,976,yes,yes,verified (text layer + OCR)
+S29,S35,0.9480,yes,yes,verified (text layer + OCR)
+S29,S35,0.951,yes,yes,verified (text layer + OCR)
+S29,S35,0.9570,yes,yes,verified (text layer + OCR)
+S29,S35,0.961,yes,yes,verified (text layer + OCR)
+S29,S35,0.9652,yes,yes,verified (text layer + OCR)
+S29,S35,0.9749,yes,yes,verified (text layer + OCR)
+S29,S35,0.9753,yes,yes,verified (text layer + OCR)
+S29,S35,"10,000",no,no,"not in paper (derived/computed by review, see record)"
+S29,S35,"2,186",no,no,"not in paper (derived/computed by review, see record)"
+S29,S35,"3,914",no,no,"not in paper (derived/computed by review, see record)"
+S29,S35,"5,000",yes,no,text layer only
+S29,S35,"60,172",no,no,"not in paper (derived/computed by review, see record)"
+S30,S36,0.999,yes,yes,verified (text layer + OCR)
+S30,S36,0.9995,yes,yes,verified (text layer + OCR)
+S30,S36,"1,063",yes,yes,verified (text layer + OCR)
+S30,S36,1.000,yes,yes,verified (text layer + OCR)
+S30,S36,1.0000,yes,yes,verified (text layer + OCR)
+S30,S36,"10,000",yes,yes,verified (text layer + OCR)
+S30,S36,100,yes,yes,verified (text layer + OCR)
+S30,S36,"2,000",yes,yes,verified (text layer + OCR)
+S30,S36,"5,000",yes,yes,verified (text layer + OCR)
+S30,S36,99.95,yes,yes,verified (text layer + OCR)
+S31,S37,0.9596,yes,no,text layer only
+S31,S37,0.9629,yes,yes,verified (text layer + OCR)
+S31,S37,0.9697,no,no,"not in paper (derived/computed by review, see record)"
+S31,S37,0.9719,no,no,"not in paper (derived/computed by review, see record)"
+S31,S37,0.9731,yes,yes,verified (text layer + OCR)
+S31,S37,0.9741,yes,no,text layer only
+S31,S37,0.9747,yes,yes,verified (text layer + OCR)
+S31,S37,0.9759,no,no,"not in paper (derived/computed by review, see record)"
+S31,S37,0.9764,yes,yes,verified (text layer + OCR)
+S31,S37,0.9828,yes,no,text layer only
+S31,S37,0.9837,yes,yes,verified (text layer + OCR)
+S31,S37,0.9880,yes,yes,verified (text layer + OCR)
+S31,S37,0.9885,yes,no,text layer only
+S31,S37,0.9891,yes,no,text layer only
+S31,S37,"1,782",yes,yes,verified (text layer + OCR)
+S31,S37,"15,124",yes,yes,verified (text layer + OCR)
+S31,S37,"2,268",yes,yes,verified (text layer + OCR)
+S31,S37,"22,681",yes,yes,verified (text layer + OCR)
+S31,S37,"7,557",yes,yes,verified (text layer + OCR)
+S32,S38,0.638,yes,yes,verified (text layer + OCR)
+S32,S38,0.793,yes,yes,verified (text layer + OCR)
+S32,S38,0.800,yes,yes,verified (text layer + OCR)
+S32,S38,0.990,yes,yes,verified (text layer + OCR)
+S32,S38,"1,048",yes,yes,verified (text layer + OCR)
+S32,S38,"1,058",yes,yes,verified (text layer + OCR)
+S32,S38,1.1,yes,yes,verified (text layer + OCR)
+S32,S38,1.12,no,no,"not found in this PDF (text layer, OCR of all 31 pages); not used in the manuscript"
+S32,S38,1.65,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,1.9,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,2.05,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,2.15,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,2.20,no,no,"not found in this PDF (text layer, OCR of all 31 pages); not used in the manuscript"
+S32,S38,2.25,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,2.3,yes,yes,verified (text layer + OCR)
+S32,S38,2.4,yes,yes,verified (text layer + OCR)
+S32,S38,2.45,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,2.5,yes,yes,verified (text layer + OCR)
+S32,S38,2.6,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,2.7,yes,yes,verified (text layer + OCR)
+S32,S38,2.9,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,"3,000",no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,3.3,yes,yes,verified (text layer + OCR)
+S32,S38,3.45,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,3.5,yes,yes,verified (text layer + OCR)
+S32,S38,3.55,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,3.65,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,3.8,yes,yes,verified (text layer + OCR)
+S32,S38,4.05,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,4.1,yes,yes,verified (text layer + OCR)
+S32,S38,4.2,yes,yes,verified (text layer + OCR)
+S32,S38,4.25,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,4.6,yes,yes,verified (text layer + OCR)
+S32,S38,5.15,no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,529,yes,yes,verified (text layer + OCR)
+S32,S38,"7,000",no,no,"not in paper (derived/computed by review, see record)"
+S32,S38,"7,650",yes,yes,verified (text layer + OCR)
+S32,S38,"7,731",yes,yes,verified (text layer + OCR)
+S34,S39,0.013,yes,yes,verified (text layer + OCR)
+S34,S39,0.021,yes,no,text layer only
+S34,S39,0.042,yes,no,text layer only
+S34,S39,0.059,yes,yes,verified (text layer + OCR)
+S34,S39,0.26,yes,yes,verified (text layer + OCR)
+S34,S39,0.40,yes,yes,verified (text layer + OCR)
+S34,S39,0.45,yes,yes,verified (text layer + OCR)
+S34,S39,0.5,yes,yes,verified (text layer + OCR)
+S34,S39,0.526,yes,yes,verified (text layer + OCR)
+S34,S39,0.53,yes,yes,verified (text layer + OCR)
+S34,S39,0.54,yes,yes,verified (text layer + OCR)
+S34,S39,0.544,yes,no,text layer only
+S34,S39,0.56,yes,yes,verified (text layer + OCR)
+S34,S39,0.61,yes,yes,verified (text layer + OCR)
+S34,S39,0.752,yes,yes,verified (text layer + OCR)
+S34,S39,0.77,yes,yes,verified (text layer + OCR)
+S34,S39,0.80,yes,yes,verified (text layer + OCR)
+S34,S39,0.812,yes,no,text layer only
+S34,S39,0.813,yes,no,text layer only
+S34,S39,000,yes,yes,verified (text layer + OCR)
+S34,S39,2.1,yes,yes,verified (text layer + OCR)
+S34,S39,3.6,yes,yes,verified (text layer + OCR)
+S34,S39,616,yes,yes,verified (text layer + OCR)
