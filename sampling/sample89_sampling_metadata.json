@@ -1,0 +1,14 @@
+{
+ "seed": 20261017,
+ "universe_A_with_abstract": 680,
+ "universe_B_with_abstract": 29,
+ "sampled_A": 60,
+ "sampled_B": 29,
+ "total": 89,
+ "dropped": {
+  "no_abstract": 139,
+  "prev_sampled": 60,
+  "other": 1398
+ },
+ "previously_sampled_titles_excluded": 60
+}

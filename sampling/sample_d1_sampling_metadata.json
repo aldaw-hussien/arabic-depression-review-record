@@ -1,0 +1,10 @@
+{
+ "seed": 20261204,
+ "frame_first_pass_exclusions": 1373,
+ "frame_core": 35,
+ "sampled_exclusions": 200,
+ "sampled_controls": 20,
+ "total": 220,
+ "register_sha256": "48435acd8548707526b375ee98470c89f1ca54990d6a424618468813e3c69603",
+ "method": "random.Random(seed).sample for each frame, then random.Random(seed).shuffle of the combined list (same generator, sequential)"
+}

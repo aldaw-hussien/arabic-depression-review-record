@@ -1,0 +1,14 @@
+
+Unsure excluded as Not relevant
+  authors x reviewer: Inc-Inc 19; Inc-Exc 1; Exc-Inc 0; Exc-Exc 200; n=220
+  observed agreement 219/220 = 0.995; Cohen's kappa = 0.972
+  first-pass exclusions flagged Relevant by reviewer: 0 of 200 (upper 95% bound for the miss rate, rule of three: 0.015)
+
+Unsure counted as Relevant
+  authors x reviewer: Inc-Inc 19; Inc-Exc 1; Exc-Inc 0; Exc-Exc 200; n=220
+  observed agreement 219/220 = 0.995; Cohen's kappa = 0.972
+  first-pass exclusions flagged Relevant by reviewer: 0 of 200 (upper 95% bound for the miss rate, rule of three: 0.015)
+
+Exclusions flagged Relevant/Unsure:
+Controls missed (core studies marked Not relevant):
+  No.44 S01 ArDep: An Arabic Lexicon for Detecting Depression

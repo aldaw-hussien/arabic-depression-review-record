@@ -1,0 +1,11 @@
+Agreement of the two sample checks, recomputed from the returned reviewer decisions and the first-round decisions (Include = sent to full-text retrieval; Exclude = excluded at title and abstract).
+
+Check 1 (60 records)
+  first round x reviewer: Exclude-Exclude 40; Include-Include 17; Include-Exclude 3 (R41, R46, R60: suicide target); Exclude-Include 0
+  observed agreement 57/60 = 0.950
+  chance agreement pe = (20/60)(17/60) + (40/60)(43/60) = 0.5722
+  Cohen's kappa = (0.950 - 0.5722) / (1 - 0.5722) = 0.883
+
+Check 2 (89 records)
+  first round x reviewer: Include-Include 23; Include-Exclude 6; Exclude-Include 2; Exclude-Exclude 58
+  observed agreement 81/89 = 0.910; Cohen's kappa = 0.788 (0.776 without No. 14 and No. 15)
