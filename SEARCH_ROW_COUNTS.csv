@@ -1,0 +1,13 @@
+group,source,rows_returned
+database,Scopus,2275
+database,ACM Digital Library,2
+database,IEEE Xplore,20
+database,Web of Science,66
+database,PubMed,98
+database,PsycINFO,94
+other method,OpenAlex,71
+other method,Google Scholar,95
+other method,Elicit,36
+other method,ResearchRabbit,108
+other method,expert suggestion,2
+other method,internet search,1

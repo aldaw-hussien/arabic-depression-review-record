@@ -1,0 +1,35 @@
+Rows from databases                                               2555  expected    2555  OK
+Rows from other methods                                            313  expected     313  OK
+Records identified                                                2868  expected    2868  OK
+Unique records                                                    2387  expected    2387  OK
+Duplicates removed (identified - unidentifiable - unique)          480  expected     480  OK
+Excluded at first-pass screening                                  1373  expected    1373  OK
+Excluded after manual screening                                    924  expected     924  OK
+Reports sought                                                      90  expected      90  OK
+  not retrieved                                                      2  expected       2  OK
+  related reports                                                    3  expected       3  OK
+  assessed in full text                                             85  expected      85  OK
+Excluded at full text                                               42  expected      42  OK
+Separate assessed case                                               0  expected       0  OK
+Included documents                                                  43  expected      43  OK
+  core studies (S)                                                  35  expected      35  OK
+  supporting documents (SP)                                          8  expected       8  OK
+Excluded records (EX)                                             2344  expected    2344  OK
+Unique = S + SP + EX                                              2387  expected    2387  OK
+Reports of included documents (documents + 2 related reports)       45  expected      45  OK
+Identifiers unique                                                2387  expected    2387  OK
+Every record has at least one source                                 0  expected       0  OK
+Included documents in no database export                            13  expected      13  OK
+Unique records of Scopus <= rows returned                         True  expected    True  OK
+Unique records of ACM Digital Library <= rows returned            True  expected    True  OK
+Unique records of IEEE Xplore <= rows returned                    True  expected    True  OK
+Unique records of Web of Science <= rows returned                 True  expected    True  OK
+Unique records of PubMed <= rows returned                         True  expected    True  OK
+Unique records of PsycINFO <= rows returned                       True  expected    True  OK
+Unique records of OpenAlex <= rows returned                       True  expected    True  OK
+Unique records of Google Scholar <= rows returned                 True  expected    True  OK
+Records carrying the Elicit flag = distinct cited papers counted      36  expected      36  OK
+Unique records of ResearchRabbit <= rows returned                 True  expected    True  OK
+Unique records of expert suggestion <= rows returned              True  expected    True  OK
+Unique records of internet search <= rows returned                True  expected    True  OK
+ALL CHECKS PASS
