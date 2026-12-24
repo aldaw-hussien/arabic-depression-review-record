@@ -1,0 +1,201 @@
+\begin{longtable}{@{}L{2.8cm}L{1.9cm}L{3.3cm}L{12.4cm}L{3.0cm}@{}}
+
+\caption{Search log: sources, dates and queries as recorded. The bibliographic databases are listed first, then the other methods. Counts are the records returned or captured by each source before de-duplication: databases 2,555, other methods 313, together 2,868 records identified. The Elicit dates and follow-up question texts and the ResearchRabbit date and seed are read from the tools' history and from the files kept; neither tool retains a search record that could be re-run. A document returned by an expert suggestion or found outside the tools that is also present in a database export is counted once, under the database.}
+\label{tab:searchlog}
+\\
+\toprule
+\textbf{Source} & \textbf{Date} & \textbf{Fields and filters} & \textbf{Query as recorded} & \textbf{Records} \\
+\midrule
+\endfirsthead
+
+\caption[]{Search log (continued).}
+\\
+\toprule
+\textbf{Source} & \textbf{Date} & \textbf{Fields and filters} & \textbf{Query as recorded} & \textbf{Records} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{\emph{Continued on next page}}
+\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\multicolumn{5}{@{}l}{\textbf{Bibliographic databases}} \\
+\addlinespace[2pt]
+Scopus (Query A; bibliographic database)
+&
+2026-10-06
+&
+Advanced document search, Documents tab, TITLE-ABS-KEY; 2010-2026 (PUBYEAR)
+&
+\texttt{TITLE-ABS-KEY(( depress* OR \textquotedbl{}major depressive\textquotedbl{} OR \textquotedbl{}mental disorder*\textquotedbl{} OR \textquotedbl{}mental illness*\textquotedbl{} ) AND ( arabic OR arabizi OR \textquotedbl{}arab*\textquotedbl{} OR \textquotedbl{}egyptian dialect\textquotedbl{} OR \textquotedbl{}gulf dialect\textquotedbl{} OR \textquotedbl{}saudi dialect\textquotedbl{} OR \textquotedbl{}iraqi dialect\textquotedbl{} ) AND ( \textquotedbl{}social media\textquotedbl{} OR \textquotedbl{}social network*\textquotedbl{} OR twitter OR tweet* OR facebook OR reddit OR instagram OR telegram OR youtube OR microblog* OR \textquotedbl{}online forum*\textquotedbl{} OR \textquotedbl{}user-generated\textquotedbl{} ) AND ( detect* OR classif* OR predict* OR identif* OR \textquotedbl{}machine learning\textquotedbl{} OR \textquotedbl{}deep learning\textquotedbl{} OR \textquotedbl{}natural language processing\textquotedbl{} OR nlp OR \textquotedbl{}text mining\textquotedbl{} OR \textquotedbl{}sentiment analysis\textquotedbl{} OR \textquotedbl{}language model*\textquotedbl{} OR transformer* OR bert OR \textquotedbl{}neural network*\textquotedbl{} OR dataset* OR corpus OR corpora )) AND PUBYEAR \textgreater{} 2009 AND PUBYEAR \textless{} 2027}
+&
+175 (Exported as CSV with abstracts)\\
+\addlinespace[3pt]
+Scopus (Query B; bibliographic database)
+&
+2026-10-06
+&
+Advanced document search, Documents tab, TITLE-ABS-KEY; 2010-2026 (PUBYEAR)
+&
+\texttt{TITLE-ABS-KEY(( depress* OR \textquotedbl{}mental health\textquotedbl{} OR \textquotedbl{}psychological distress\textquotedbl{} OR suicid* ) AND ( arabic OR arabizi OR \textquotedbl{}arab*\textquotedbl{} ) AND ( text* OR post* OR tweet* OR \textquotedbl{}social media\textquotedbl{} OR corpus OR dataset* OR \textquotedbl{}natural language processing\textquotedbl{} OR nlp )) AND PUBYEAR \textgreater{} 2009 AND PUBYEAR \textless{} 2027}
+&
+2100 (Broad sensitivity query; 154 records also in Query A)\\
+\addlinespace[3pt]
+ACM Digital Library (1; bibliographic database)
+&
+2026-10-06
+&
+All fields (full text); None applied
+&
+\texttt{[All: depress*] AND [All: arab*] AND [[All: \textquotedbl{}social media\textquotedbl{}] OR [All: twitter] OR [All: tweet*] OR [All: \textquotedbl{}social network*\textquotedbl{}] OR [All: reddit] OR [All: facebook]] AND [[All: detect*] OR [All: classif*] OR [All: predict*] OR [All: \textquotedbl{}machine learning\textquotedbl{}] OR [All: \textquotedbl{}deep learning\textquotedbl{}] OR [All: \textquotedbl{}natural language processing\textquotedbl{}] OR [All: nlp] OR [All: \textquotedbl{}sentiment analysis\textquotedbl{}] OR [All: dataset*] OR [All: corpus]]}
+&
+797 (Too broad (searches full text); not screened)\\
+\addlinespace[3pt]
+ACM Digital Library (2; bibliographic database)
+&
+2026-10-06
+&
+Abstract; None applied
+&
+\texttt{[Abstract: depress*] AND [[Abstract: arabic] OR [Abstract: arabizi]] AND [[Abstract: \textquotedbl{}social media\textquotedbl{}] OR [Abstract: twitter] OR [Abstract: tweet*] OR [Abstract: \textquotedbl{}social network*\textquotedbl{}] OR [Abstract: reddit] OR [Abstract: facebook]] AND [[Abstract: detect*] OR [Abstract: classif*] OR [Abstract: predict*] OR [Abstract: \textquotedbl{}machine learning\textquotedbl{}] OR [Abstract: \textquotedbl{}deep learning\textquotedbl{}] OR [Abstract: \textquotedbl{}natural language processing\textquotedbl{}] OR [Abstract: nlp] OR [Abstract: \textquotedbl{}sentiment analysis\textquotedbl{}]]}
+&
+2 (Both records were also returned by other sources (ArDep, Explainable Deep Learning))\\
+\addlinespace[3pt]
+ACM Digital Library (3; bibliographic database)
+&
+2026-10-06
+&
+Title or Abstract; None applied
+&
+\texttt{[[Title: depress*] OR [Abstract: depress*]] AND [[Title: arab*] OR [Abstract: arab*]] AND [[Title: \textquotedbl{}social media\textquotedbl{}] OR [Title: twitter] OR [Title: tweet*] OR [Title: \textquotedbl{}social network*\textquotedbl{}] OR [Title: reddit] OR [Title: facebook] OR [Abstract: \textquotedbl{}social media\textquotedbl{}] OR [Abstract: twitter] OR [Abstract: tweet*] OR [Abstract: \textquotedbl{}social network*\textquotedbl{}] OR [Abstract: reddit] OR [Abstract: facebook]]}
+&
+2 (Same two records as ACM Digital Library query 2)\\
+\addlinespace[3pt]
+IEEE Xplore (bibliographic database)
+&
+2026-10-16
+&
+All Metadata; All Results; 2010--2026; sorted by relevance.
+&
+\texttt{("All Metadata":depression OR "All Metadata":"depressive symptoms") AND ("All Metadata":Arabic OR "All Metadata":"Arabic language") AND ("All Metadata":text OR "All Metadata":textual OR "All Metadata":tweets OR "All Metadata":"social media")}
+&
+20 (17 conference papers and 3 journal articles; exported as CSV)\\
+\addlinespace[3pt]
+Web of Science Core Collection (bibliographic database)
+&
+2026-10-17
+&
+Topic search (TS=); Core Collection (individual indexes and time span not recorded)
+&
+\texttt{TS=((depress* OR "depression detection" OR "depression classification" OR "depressive symptoms") AND (Arabic OR "Arabic language" OR "Arabic text" OR "Arabic tweets") AND ("social media" OR Twitter OR tweets OR Facebook OR forums OR "online communities"))}. Formulated and executed by the first author.\par\smallskip
+Records note: 66 results displayed on the Web of Science Core Collection; all 66 records exported. The two available Excel files have identical content and hold 66 rows with 66 distinct accession numbers.
+&
+66 (66 displayed; 66 exported)\\
+\addlinespace[3pt]
+PubMed, query 1 (bibliographic database)
+&
+2026-11-29
+&
+Advanced search; fields [tiab]; publication date 2010:2026 [dp]; no other filter; sorted by best match.
+&
+\texttt{(depress*[tiab] OR "major depressive"[tiab] OR "mental disorder*"[tiab] OR "mental illness*"[tiab]) AND (arabic[tiab] OR arabizi[tiab] OR arab[tiab] OR arabs[tiab] OR "arab world"[tiab] OR "arab countries"[tiab] OR "arabic dialect*"[tiab] OR "egyptian dialect*"[tiab] OR "gulf dialect*"[tiab] OR "khaleeji"[tiab] OR "saudi dialect*"[tiab] OR "iraqi dialect*"[tiab] OR "levantine"[tiab] OR "syrian dialect*"[tiab] OR "lebanese dialect*"[tiab] OR "jordanian dialect*"[tiab] OR "palestinian dialect*"[tiab] OR "maghrebi"[tiab] OR "moroccan dialect*"[tiab] OR "algerian dialect*"[tiab] OR "tunisian dialect*"[tiab] OR "libyan dialect*"[tiab] OR "sudanese dialect*"[tiab] OR "yemeni dialect*"[tiab] OR "kuwaiti dialect*"[tiab] OR "emirati dialect*"[tiab] OR "qatari dialect*"[tiab] OR "bahraini dialect*"[tiab] OR "omani dialect*"[tiab] OR "mauritanian dialect*"[tiab]) AND ("social media"[tiab] OR "social network*"[tiab] OR twitter[tiab] OR tweet*[tiab] OR facebook[tiab] OR reddit[tiab] OR instagram[tiab] OR telegram[tiab] OR youtube[tiab] OR microblog*[tiab] OR blog*[tiab] OR "online forum*"[tiab] OR "online communit*"[tiab] OR "user-generated"[tiab]) AND 2010:2026[dp]}\par\smallskip
+Records note: 84 results; all 84 exported in PubMed format. PubMed reported that the term \texttt{arabizi} was not found and that 15 quoted dialect phrases (from \texttt{gulf dialect*} to \texttt{mauritanian dialect*}) were not in its phrase index; the query was run unchanged.
+&
+84 (84 displayed; 84 exported)\\
+\addlinespace[3pt]
+PubMed, query 2 (bibliographic database)
+&
+2026-11-29
+&
+Advanced search; fields [tiab]; publication date 2010:2026 [dp]; no other filter; sorted by best match.
+&
+\texttt{(depress*[tiab] OR "major depressive"[tiab] OR "mental disorder*"[tiab] OR "mental illness*"[tiab]) AND (arabic[tiab] OR arabizi[tiab] OR arab[tiab] OR arabs[tiab] OR "arab world"[tiab] OR "arab countries"[tiab] OR "arabic dialect*"[tiab] OR "egyptian dialect*"[tiab] OR "gulf dialect*"[tiab] OR "khaleeji"[tiab] OR "saudi dialect*"[tiab] OR "iraqi dialect*"[tiab] OR "levantine"[tiab] OR "syrian dialect*"[tiab] OR "lebanese dialect*"[tiab] OR "jordanian dialect*"[tiab] OR "palestinian dialect*"[tiab] OR "maghrebi"[tiab] OR "moroccan dialect*"[tiab] OR "algerian dialect*"[tiab] OR "tunisian dialect*"[tiab] OR "libyan dialect*"[tiab] OR "sudanese dialect*"[tiab] OR "yemeni dialect*"[tiab] OR "kuwaiti dialect*"[tiab] OR "emirati dialect*"[tiab] OR "qatari dialect*"[tiab] OR "bahraini dialect*"[tiab] OR "omani dialect*"[tiab] OR "mauritanian dialect*"[tiab]) AND ("large language model*"[tiab] OR LLM[tiab] OR LLMs[tiab] OR GPT[tiab] OR gpt4[tiab] OR chatgpt[tiab] OR llama[tiab] OR gemini[tiab] OR claude[tiab] OR "zero-shot"[tiab] OR "few-shot"[tiab] OR prompt*[tiab] OR "generative AI"[tiab] OR "foundation model*"[tiab]) AND 2010:2026[dp]}\par\smallskip
+Records note: 14 results; all 14 exported in PubMed format; one of them was also returned by query 1. The same warnings as for query 1 were reported.
+&
+14 (14 displayed; 14 exported)\\
+\addlinespace[3pt]
+PsycINFO through APA PsycNet (bibliographic database)
+&
+2026-11-30
+&
+Advanced search; field Any Field; 100 results per page, sorted by year.
+&
+\texttt{Any Field: depress* OR Any Field: "major depressive" OR Any Field: "mental disorder*" OR Any Field: "mental illness*" AND Any Field: arabic OR Any Field: arabizi OR Any Field: arab OR Any Field: arabs OR Any Field: "arab world" OR Any Field: "arab countries" OR Any Field: "arabic dialect*" OR Any Field: "egyptian dialect*" OR Any Field: "gulf dialect*" OR Any Field: khaleeji OR Any Field: "saudi dialect*" OR Any Field: "iraqi dialect*" OR Any Field: levantine OR Any Field: "syrian dialect*" OR Any Field: "lebanese dialect*" OR Any Field: "jordanian dialect*" OR Any Field: "palestinian dialect*" OR Any Field: maghrebi OR Any Field: "moroccan dialect*" OR Any Field: "algerian dialect*" OR Any Field: "tunisian dialect*" OR Any Field: "libyan dialect*" OR Any Field: "sudanese dialect*" OR Any Field: "yemeni dialect*" OR Any Field: "kuwaiti dialect*" OR Any Field: "emirati dialect*" OR Any Field: "qatari dialect*" OR Any Field: "bahraini dialect*" OR Any Field: "omani dialect*" OR Any Field: "mauritanian dialect*" AND Any Field: "social media" OR Any Field: "social network*" OR Any Field: twitter OR Any Field: tweet* OR Any Field: facebook OR Any Field: reddit OR Any Field: instagram OR Any Field: telegram OR Any Field: youtube OR Any Field: microblog* OR Any Field: blog* OR Any Field: "online forum*" OR Any Field: "online communit*" OR Any Field: "user-generated"}
+Records note: PsycNet reported 95 results (PsycInfo 91, PsycArticles 3, PsycBooks 0, PsycExtra 1). The 91 PsycInfo records were exported; the 3 PsycArticles records were exported from the PsycArticles tab of the same query run earlier on the same day with the limit 2010--2026 (93 results). PsycExtra, a separate gray-literature database that was not part of the access obtained, was not searched. The field Any Field includes author affiliations.
+&
+95 (91 PsycInfo, 3 PsycArticles, 0 PsycBooks, 1 PsycExtra; 94 exported) \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Databases, total (Scopus 2,275; ACM Digital Library 2; IEEE Xplore 20; Web of Science 66; PubMed 98; PsycINFO 94)}} & \textbf{2,555} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Other methods}} \\
+\addlinespace[2pt]
+OpenAlex (open bibliographic index/API)
+&
+2026-10-06
+&
+Works API, title\_and\_abstract.search; 2010-2026
+&
+\texttt{title\_and\_abstract.search: (depression OR depressed OR depressive OR \textquotedbl{}mental disorder\textquotedbl{} OR \textquotedbl{}mental illness\textquotedbl{}) AND (arabic OR arabizi OR arab) AND (\textquotedbl{}social media\textquotedbl{} OR twitter OR tweets OR \textquotedbl{}social network\textquotedbl{} OR facebook OR reddit OR telegram) AND (detection OR classification OR prediction OR \textquotedbl{}machine learning\textquotedbl{} OR \textquotedbl{}deep learning\textquotedbl{} OR \textquotedbl{}natural language processing\textquotedbl{} OR \textquotedbl{}sentiment analysis\textquotedbl{}); publication\_year 2010-2026}\par\smallskip
+The only retained raw API response, which holds the 71 records counted (the same 71 work identifiers as the results file; its SHA-256 begins 5c0bd532a8ec8970), echoes a narrower query than the one recorded in the search log. The query shown above is the one recorded in the search log and is used as the methodological reference query (author decision); the echoed query lacks ``mental disorder'', ``mental illness'' and \textit{arab}, and its other terms are the same in a different order: \texttt{title\_and\_abstract.search: (depressed OR depression OR depressive) AND (arabic OR arabizi) AND (\textquotedbl{}social media\textquotedbl{} OR \textquotedbl{}social network\textquotedbl{} OR facebook OR reddit OR telegram OR tweets OR twitter) AND (\textquotedbl{}deep learning\textquotedbl{} OR \textquotedbl{}machine learning\textquotedbl{} OR \textquotedbl{}natural language processing\textquotedbl{} OR \textquotedbl{}sentiment analysis\textquotedbl{} OR classification OR detection OR prediction); publication\_year 2010--2026}. The response does not prove that the recorded query was the one executed, and no execution history is claimed; the count of 71 is as recorded. The retained response gives the relative request path, \texttt{page}=1 and \texttt{per\_page}=200; the exact execution time and the index version were not retained.
+&
+71 (Run through the browser; stemming applied by OpenAlex; narrower than Scopus Query A; see the note under the query)\\
+\addlinespace[3pt]
+Google Scholar (web search engine)
+&
+2026-10-16
+&
+Web interface, not signed in; 2010--2026; sorted by relevance; patents excluded; citations included
+&
+\texttt{"Arabic depression" ("social media" OR tweets OR forum)}\par\smallskip
+Records note: about 95 results displayed; 95 records captured (CSV, without abstracts or identifiers). Of the 95, 26 matched records already held, 4 were not separate records and 65 entered screening.
+&
+95 (about 95 displayed; 95 captured)\\
+\addlinespace[3pt]
+Elicit (AI-based literature-search platform; record discovery only)
+&
+2026-09-03
+&
+Two natural-language questions (one English, one Arabic) and six follow-up questions proposed by the tool
+&
+Primary question (English), verbatim: ``Developing a Machine Learning--Based Model for Depression Detection from Arabic Social Media Texts''. Primary question (Arabic), verbatim and uncorrected: \raisebox{-0.25ex}{\includegraphics[width=12.2cm]{figures/elicit_q_ar.pdf}} Follow-up questions (six, proposed by the tool): ``Accuracy of transformer models for Arabic depression text classification''; ``Transformer architectures comparison for Arabic depression text classification''; ``Transformer variants' F1 scores for Arabic depression detection''; ``F1 score comparison of transformer models for Arabic depression detection''; ``F1 scores comparison of BERT, AraBERT, and MARBERT models''; ``Transformer architectures performance metrics for Arabic depression detection''
+&
+36 (distinct cited papers across the Elicit exports; not the total number of papers discovered or retrieved)\\
+\addlinespace[3pt]
+ResearchRabbit (topic-based discovery)
+&
+2026-10-03
+&
+Topic-based discovery
+&
+One search started from the single topic statement ``Developing a Machine Learning-Based Model for Depression Detection from Arabic Social Media Texts'' and nothing else; run and exported the same day
+&
+108 (Two exports; 50 records selected by the first author)\\
+\addlinespace[3pt]
+Expert suggestions (other discovery route)
+&
+
+&
+Direct suggestions
+&
+Not applicable
+&
+2 (suggestions by experts and others; three further suggested documents and one document found outside the search tools were already present in a database export, and one further suggested document was also returned by Google Scholar; each is counted once, under the database or, for the last, under Google Scholar)\\
+\addlinespace[3pt]
+Other method: general internet search (other discovery route)
+&
+Not recorded
+&
+One document (Wongkoblap and colleagues, preprint and journal version)
+&
+Not applicable
+&
+1 (found by a general internet search; the date and route are not documented)\\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Other methods, total (OpenAlex 71; Google Scholar 95; Elicit 36; ResearchRabbit 108; expert suggestions 2; internet search 1)}} & \textbf{313} \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{All sources, records identified (2,555 + 313)}} & \textbf{2,868} \\
+\end{longtable}

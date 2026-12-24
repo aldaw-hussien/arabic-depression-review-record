@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs,longtable,array,pdflscape,enumitem,xcolor,graphicx}
+\usepackage[hyphens]{url}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue]{hyperref}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parskip}{4pt}
+\hypersetup{pdftitle={Review protocol as applied (retrospective): Arabic Depression Detection: A Critical Review of Dataset Provenance, Labels and Evaluation},pdfauthor={Aldaw Hussien; Bassam Alkindy}}
+\begin{document}
+\begin{center}
+{\large\bfseries Review protocol as applied (retrospective)}\\[4pt]
+{\bfseries Arabic Depression Detection: A Critical Review of Dataset Provenance, Labels and Evaluation}\\[8pt]
+Aldaw Hussien and Bassam Alkindy\\
+Department of Computer Science, College of Science, Mustansiriyah University, Baghdad, Iraq
+\end{center}
+
+\begin{center}\fbox{\parbox{0.92\linewidth}{\small\textbf{Status of this document.} This protocol was written after the search, screening and extraction of the review were completed. It records the procedure as it was applied. It is \emph{not} a preregistration, and no protocol was prepared or registered before the review began. Departures from a protocol prepared in advance are listed in Section~\ref{sec:departures}.}}\end{center}
+
+\section{Purpose}
+The document describes, in one place, the review questions, eligibility rule, sources, search, screening, extraction, appraisal and synthesis that were used in the review named above, so that the procedure can be inspected and repeated. The paper and its appendices hold the results.
+
+\section{Type of review and questions}
+The work is a critical review of a defined body of documents. It is not a systematic review, a meta-analysis or a validation of diagnostic accuracy, and its subject is the computational classification of depression-related text, not the diagnosis of depression. The search, screening and record accounting were guided by PRISMA 2020 (Page et al., \emph{BMJ} 2021), which the review adapts and does not apply in full. Five questions organise the analysis:
+\begin{description}[leftmargin=1.6cm,labelwidth=1.4cm,itemsep=2pt]
+  \item[RQ1] How have datasets, platforms, tasks and methods for Arabic social-media depression detection developed over time?
+  \item[RQ2] How are datasets constructed and annotated, and what do the examined sources report about label provenance and dataset lineage?
+  \item[RQ3] How have representations and machine-learning approaches evolved from lexicon-based and classical methods to neural, Transformer-based and large-language-model approaches?
+  \item[RQ4] How are these approaches evaluated, and which limitations affect the comparability of reported results?
+  \item[RQ5] Which evidence gaps recur across datasets, annotation, lineage, evaluation, reproducibility and task definition?
+\end{description}
+
+\section{Eligibility criteria}
+A document was eligible when it met three criteria together, each by text that the document actually analysed:
+\begin{enumerate}[itemsep=1pt]
+  \item[C1] the target is depression (depression detection, depressive-symptom classification, or a multi-condition classification in which depression is an explicitly labelled category);
+  \item[C2] the text is Arabic (native Arabic, or translated into Arabic as the input of the main experiments);
+  \item[C3] the data are internet or social-media text (microblogs, social-network posts, forums, Reddit and similar user-generated text).
+\end{enumerate}
+Eligibility and the sufficiency of the reported evidence were judged separately: an incomplete report, or an unavailable dataset, was not a ground for exclusion, and a criterion with insufficient evidence was investigated rather than turned into an exclusion. A document that only plans a corpus did not qualify as eligible (it is held as a supporting document). Excluded were documents whose only target is suicide or suicidal ideation (with one stated exception, retained as a supporting document because it evaluates a depression-labelled dataset), emotion or sentiment without a depression label, hate speech or cyberbullying, speech, audio, image or video material, anxiety-, PTSD- or OCD-only targets, and clinical or psychometric studies without social-media text. Translated, generated and automatically labelled material was recorded and counted, not excluded. Publication years searched: 2010 to 2026 where the source allowed a date filter (Appendix~A).
+
+\section{Information sources and search}
+Records were identified from six bibliographic databases (Scopus, the ACM Digital Library, IEEE Xplore, the Web of Science Core Collection, PubMed and PsycINFO through APA PsycNet) and six other methods (OpenAlex, Google Scholar, Elicit, ResearchRabbit, expert suggestions and one document found by a general internet search), between 3 September and 30 November 2026. Each source was searched once, on the dates in Appendix~A; no update search was run. PubMed and PsycINFO were the last sources searched. The first author formulated and ran the queries of IEEE Xplore, Web of Science, Google Scholar, PubMed and PsycINFO. Search strings, fields, filters and counts, as recorded, are in Appendix~A. The databases returned 2,555 records and the other methods 313, together 2,868 records. The PubMed queries combine terms for depression and mental disorder, for Arabic and the dialects of the Arab countries and for social media; unlike the queries of the other sources, they carry no term for the method, and query~2 replaces the social-media block with terms for large language models.
+
+\section{Record management}
+Records were de-duplicated on a match of digital object identifier or title. Of 2,868 records identified, 480 duplicates were removed and one row that could not be identified as a record was set aside, which left 2,387 unique records. Every unique record carries one identifier and one disposition in a register.
+
+\section{Screening and eligibility assessment}
+Screening used the three criteria above and text only, and every decision was a human assessment. The first author screened the records on title and abstract, excluded records that clearly failed the criteria, and recorded each decision and reason; the results of each database were screened as they were returned. The second author reviewed each stage and then completed and documented a full review of the screening records and of the full-text assessment materials, and recorded full agreement (100\%) with the first author's decisions. This is verification of the first author's screening, not independent duplicate screening. Of the 2,387 unique records, 1,373 (all from Scopus) were excluded in a first-pass screening and 924 after manual screening on title and abstract; 90 reports were sought, two of which could not be retrieved and three of which were related reports of other studies, and 85 were assessed in full text by the first author. Of these 85, 42 were excluded and 43 included (35 core studies and 8 supporting documents). A keyword check of the first-pass exclusions, run after the screening, led to two records being read in full text and included. Three separate external checks of the screening were carried out by reviewers independent of the author list, on samples of 60 records, 89 records and 220 titles; their statistics are reported separately and are not combined.
+
+\section{Data extraction}
+The same fields were extracted for every core study from the full text, by the first author and reviewed in full by the second author, and every extracted value is tied to the page of its source: status, task, platform, dataset (size, collection period and composition), unit of analysis, language and dialect, label source, annotators and agreement, split and validation, model, metrics, dataset lineage, synthetic or translated content, availability of data and code, and printed inconsistencies, which are recorded and not corrected. A field that a paper does not report is marked not reported and is not inferred. Values that conflict are recorded side by side and not reconciled. Extraction was not independent double extraction.
+
+\section{Appraisal of the studies}
+No formal risk-of-bias instrument was applied, because most studies report no evaluation protocol that such instruments assume. A four-criterion methodological matrix was completed for each core study: separation of users across partitions, checks on the labels, independence of the data from other core studies, and reproducibility. Each cell records what the examined passages report (Yes, Partial, No, or not applicable) and no composite score was computed.
+
+\section{Synthesis}
+The synthesis is narrative and descriptive. No results were pooled and no effect was estimated. Metrics are quoted as printed, within the dataset, task, split and model to which they belong, and are neither compared across studies nor ranked. The analytical categories (label provenance, dataset families, evaluation designs and the count of synthetic, translated or automatically labelled material) were developed and refined while the documents were read.
+
+\section{Certainty of evidence and reporting bias}
+No formal rating of the certainty of the evidence was made, and risk of bias from missing or selectively reported results was not assessed, because nothing is pooled. The conclusions describe what the examined papers report and are not graded findings.
+
+\section{Departures from a protocol prepared in advance}\label{sec:departures}
+\begin{itemize}[itemsep=1pt]
+  \item No protocol was prepared or registered before the search; this document is retrospective.
+  \item The three eligibility criteria were agreed by both authors before screening; the analytical categories used in the synthesis were developed while the documents were read and were not fixed in advance.
+  \item Each source was searched once. No update search was run, so the evidence base is a snapshot of the search dates in Appendix~A.
+  \item Screening was by the first author with full review by the second author, not independent duplicate screening; the three external checks are samples and do not show that no eligible record was missed.
+  \item Extraction was not independent duplicate extraction, and no formal risk-of-bias or certainty-of-evidence assessment was made.
+\end{itemize}
+
+\section{Materials}
+The register of all 2,387 records, the search log, the screening and sampling scripts, and the extraction records are held in the reproducibility package that accompanies the manuscript.
+
+\clearpage
+\begin{landscape}
+\section*{Appendix A. Search log}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.06}
+\input{searchlog_block.tex}
+\endgroup
+\end{landscape}
+\end{document}
