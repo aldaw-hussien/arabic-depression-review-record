@@ -1,0 +1,91 @@
+﻿register_no,search_stage,title,register_status,register_detail,report_class,final_outcome,final_category,override_of_register,basis
+1,1,AI-Based Early Detection of Depression Using Arabic Tweets: A Comparative Study of Machine Learning and Deep Learning Approaches,Pending full text,Pending full text,not retrieved,—,—,Y,Report not retrieved (S1 Table S1.4)
+2,1,Detection of Depression Among Arabic Twitter Users Using a Convolutional Neural Network,Included,Included: Core,assessed,included,core,,register status
+3,1,Arabic Depression Detection from Social Media Text Using an Ensemble of Transformer Classifiers,Included,Included: Core,assessed,included,core,,register status
+4,1,"A train-once, evaluate-twice protocol for cross-lingual depression detection with large language models",Included,Included: Core,assessed,included,core,,register status
+5,1,Deep Learning Approach for Early Prediction of Depression on Social Network,Pending full text,Pending full text,assessed,excluded,—,Y,Full text obtained after Stage 1 screening and read; Arabic data not established (S1 notes)
+6,1,Explainable depression detection from low-resource languages using CNN-BiLSTM with deep attention mechanism,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+7,1,Transforming Arabic Text Analysis: Integrating Applied Linguistics with m-Polar Neutrosophic Set Mood Change and Depression on Social Media,Pending full text,Pending full text,assessed,excluded,—,Y,Full text obtained after Stage 1 screening and read; Arabic data not established (S1 notes)
+8,1,A Systematic Review of Computational Approaches for Depression Detection from Social Media in Low-Resource Linguistic Contexts,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+9,1,Deep Learning for Detecting Mental Disorder from User Content on Social Media,Included,Included: Core,assessed,included,core,,register status
+10,1,The Metaphorical Conceptualization of Depression in Arabic Blogs Written by Patients with Depressive Disorder,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+11,1,Uncertainty-aware Semi-supervised Ensemble Teacher Framework for Multilingual Depression Detection,Included,Included: Core,assessed,included,core,,register status
+12,1,Novel Transformer Based Contextualized Embedding and Probabilistic Features for Depression Detection From Social Media,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+13,1,Cross-Lingual Depression Detection for Twitter Users: A Comparative Sentiment Analysis of English and Arabic Tweets,Pending full text,Pending full text,related report,—,—,Y,Related report: preprint of S23 (S1 Table S1.2 caption note)
+14,1,An evaluation dataset for depression detection in Arabic social media,Pending full text,Pending full text,assessed,included,core,Y,Full text obtained after Stage 1 screening; core study S33 (S2 evidence records)
+15,1,AUTOMATIC CLASSIFICATION FOR PREDICTING DEPRESSION AMONG ARABIC TWITTER USERS BASED ON MACHINE LEARNING APPROACHES,Pending full text,Pending full text,not retrieved,—,—,Y,Report not retrieved (S1 Table S1.4)
+16,1,Deep learning algorithm for suicide sentiment prediction,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+17,1,Machine Learning Methods for Detecting Depression in Arabic Tweets: A Comprehensive Performance Analysis with Enhanced Evaluation Metrics,Included,Included: Core,assessed,included,core,,register status
+18,1,Multilingual Depression Screening via Social Media: Comparative Analysis of Machine Learning Models on English and Arabic Text,Included,Included: Core,assessed,included,core,,register status
+19,1,Mental MARBERT: Domain-Adaptive Pre-training and Two-Stage Fine-Tuning for Arabic Mental Health Disorders Detection,Included,Included: Core,assessed,included,core,,register status
+20,1,Early Detection of Multilingual Mental Health Depression Using Pretrained Transformers and Machine Learning,Included,Included: Core,assessed,included,core,,register status
+21,1,Fine-tuning BERT Transformers for Detecting Depression from Arabic Social Media,Included,Included: Core,assessed,included,core,,register status
+22,1,Benchmarking Large Language Models for Arabic Mental Health Screening,Included,Included: Core,assessed,included,core,,register status
+23,1,NLP-Based Automatic Depression Detection on Social Media: An Overview with a Focus on Arabic-Language Data,Included,Included: Supporting,assessed,included,supporting,,register status
+24,1,Recognition Model for Major Depressive Disorder in Arabic User-Generated Content,Included,Included: Core,assessed,included,core,,register status
+25,1,Detecting Depression in Arabic Texts Using AI Techniques,Included,Included: Core,assessed,included,core,,register status
+26,1,CARMA: Comprehensive Automatically-Annotated Reddit Mental Health Dataset for Arabic,Included,Included: Core,assessed,included,core,,register status
+27,1,Detection of Depression from Arabic Tweets Using Machine Learning,Included,Included: Core,assessed,included,core,,register status
+28,1,Toward Early Detection of Depression: Detecting Depression Symptoms in Arabic Tweets Using Pretrained Transformers,Included,Included: Core,assessed,included,core,,register status
+29,1,Expression of Depression Among Arab Twitter Users Using Arabic Corpus Analysis,Included,Included: Core,assessed,included,supporting,Y,Supporting document SP04 (S0 concordance; S2 record)
+30,1,Sentiment Analysis Using Various Machine Learning Techniques on Depression Review Data,Included,Included: Core,assessed,included,core,,register status
+31,1,Depression detection for twitter users using sentiment analysis in English and Arabic tweets,Included,Included: Core,assessed,included,core,,register status
+32,1,Depression Detection Using Sentiment Analysis Techniques in Arabic Text,Included,Included: Core,assessed,included,core,,register status
+33,1,Explainable Deep Learning for Mental Health Detection from English and Arabic Social Media Posts,Included,Included: Core,assessed,included,core,,register status
+34,1,Early Risk Prediction of Depression Based on Social Media Posts in Arabic,Included,Included: Core,assessed,included,supporting,Y,Supporting document SP03 (S0 concordance; S2 record)
+35,1,Attention-Based Bi-LSTM Model for Arabic Depression Classification,Included,Included: Core,assessed,included,core,,register status
+36,1,Twitter Arabic Sentiment Analysis to Detect Depression Using Machine Learning,Included,Included: Core,assessed,included,core,,register status
+37,1,AraDepSu: Detecting Depression and Suicidal Ideation in Arabic Tweets Using Transformers,Included,Included: Core,assessed,included,core,,register status
+38,1,Modern Standard Arabic Mood Changing and Depression Dataset,Included,Included: Core,assessed,included,core,,register status
+39,1,Depression Detection In Arabic Tweets Using Deep Learning,Included,Included: Core,assessed,included,core,,register status
+40,1,Depression Detection Through Identifying Depressive Arabic Tweets From Saudi Arabia: Machine Learning Approach,Included,Included: Core,assessed,included,core,,register status
+41,1,Depression Detection from Arabic Tweets Using Machine Learning Techniques,Included,Included: Core,assessed,included,core,,register status
+42,1,Prediction of Depressed Arab Women Using Their Tweets,Included,Included: Core,assessed,included,core,,register status
+43,1,CairoDep: Detecting Depression in Arabic Posts Using BERT Transformers,Included,Included: Core,assessed,included,core,,register status
+44,1,Predicting Depression Symptoms in an Arabic Psychological Forum,Included,Included: Core,assessed,included,core,,register status
+45,1,ArDep: An Arabic Lexicon for Detecting Depression,Included,Included: Core,assessed,included,core,,register status
+46,1,Detecting Arabic Depressed Users from Twitter Data,Included,Included: Core,assessed,included,core,,register status
+47,1,SentiNeural: A Depression Clustering Technique for Egyptian Women Sentiments,Included,Included: Core,assessed,included,supporting,Y,Supporting document SP02 (S0 concordance; S2 record)
+48,1,A Large-Scale Social Media Corpus for the Detection of Youth Depression (Project Note),Included,Included: Core,assessed,included,supporting,Y,Supporting document SP01 (2018 project note; S0 concordance; S2 record)
+49,1,Arabic Sentiment Analysis Using ArabicBERT Models with Explainable AI for Feature Importance,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+50,1,Explainable Deep Learning for Early Mental Health Detection in Arabic Social Media Texts,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+51,1,"Building Arabic NLP from the Ground Up: Twenty Years of Lessons, Failures, and Open Problems",Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+52,1,Early detection of depression on Twitter using machine learning techniques and pre-processing steps,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+53,1,A Scoping Review of Arabic Natural Language Processing for Mental Health,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+54,1,Depression Detection in Social Media: A Comprehensive Review of Machine Learning and Deep Learning Techniques,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+55,1,Pre-Trained Language Models for Mental Health: An Empirical Study on Arabic Q\&A Classification,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+56,1,Depression Detection from Social Media Text Analysis using Natural Language Processing Techniques and Hybrid Deep Learning Model,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+57,1,A Hybrid Deep Learning Model for Predicting Depression Symptoms From Large-Scale Textual Dataset,Excluded at full text,Excluded (earlier full-text review),assessed,separate case,—,Y,"Almutairi et al.: Related Study, criterion C2 not established; neither core nor exclusion (S1 Table S1.2)"
+58,1,Depression detection with machine learning of structural and non-structural dual languages,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+59,1,Leveraging Social Media and Deep Learning for Sentiment Analysis for Smart Governance: A Case Study of Public Reactions to Educational Reforms in Saudi Arabia,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+60,1,Depression Detection on Social Media: A Classification Framework and Research Challenges and Opportunities,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+61,1,MentalQA: An Annotated Arabic Corpus for Questions and Answers of Mental Healthcare,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+62,1,Detecting Suicidality in Arabic Tweets Using Machine Learning and Deep Learning Techniques,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+63,1,Empirical Analysis for Detecting Arabic Online Suicidal Ideation,Excluded at full text,Excluded by the rule at full text,assessed,included,supporting,Y,Supporting document SP07 (retained as an exception to the suicide-target rule; S0 concordance; S2 record)
+64,1,Leveraging feature-level fusion representations and attentional bidirectional RNN-CNN deep models for Arabic affect analysis on Twitter,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+65,1,"Machine Learning Algorithms for Depression: Diagnosis, Insights, and Research Directions",Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+66,1,Justifying Arabic Text Sentiment Analysis Using Explainable AI (XAI): LASIK Surgeries Case Study,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+67,1,Prediction of suicidal ideation in a new Arabic annotated dataset,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+68,1,Machine Learning Models to Detect Anxiety and Depression through Social Media: A Scoping Review,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+69,1,Improving Arabic Cognitive Distortion Classification in Twitter using BERTopic,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+70,1,Framework for suicide detection from Arabic tweets using deep learning,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+71,1,An optimized deep learning approach for suicide detection through Arabic tweets,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+72,1,Evaluation of Arabic-Based Contextualized Word Embedding Models,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+73,1,Dialect Identification in Nuanced Arabic Tweets Using Farasa Segmentation and AraBERT,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+74,1,Adapting MARBERT for Improved Arabic Dialect Identification: Submission to the NADI 2021 Shared Task,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+75,1,Arabic dialect identification: An Arabic-BERT model with data augmentation and ensembling strategy,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+76,1,Arabic Dialect Identification Using BERT Fine-Tuning,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+77,1,Sentiment Analysis of Arabic Jordanian Dialect Tweets,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+78,1,Arabic Tweets Sentimental Analysis Using Machine Learning,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+79,1,Sentiment Analysis Challenges of Informal Arabic Language,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+80,1,Transliteration of Arabizi into Arabic Orthography: Developing a Parallel Annotated Arabizi-Arabic Script SMS/Chat Corpus,Excluded at full text,Excluded (earlier full-text review),assessed,excluded,—,,register status
+2229,2,Dialect-Aware Arabic NLP Frameworks for Social Media-Based Depression Detection: A Scoping Review,Pending full text,Pending full text,assessed,included,supporting,Y,"Scoping review of Arabic NLP, supporting document (S1 Table S1.3)"
+2230,2,Depression detection from social media platforms: A systematic literature review,Excluded at full text,Excluded by the rule at full text (author decision),assessed,excluded,—,,register status
+2232,2,A comprehensive evaluation of large language models on mental illnesses in arabic context,Pending full text,Related report linked to S26,related report,—,—,Y,Related report: arXiv version of S22 (S1 Stage 2 paragraph)
+2239,2,A survey on multilingual mental disorders detection from social media data,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+2240,2,A Time-Aware Multilingual Multimodal Framework for Depression Detection on Social Media,Excluded at full text,Excluded by the rule at full text,assessed,excluded,—,,register status
+2242,2,A time-aware multilingual multimodal framework for detecting depression-related expressions on social media,Pending full text,Pending full text,related report,—,—,Y,"Related report: published version of Sharma et al., linked to excluded study No. 2240 (S1)"
+2251,2,Enhancing Depression Detection Accuracy via Decision Tree and Salp Swarm-Based Feature Optimization,Excluded at full text,Excluded by the rule at full text (author decision),assessed,excluded,—,,register status
+S3-PMID42909015,3,"Explainable detection of depression in Arabic tweets: identifying clinically meaningful linguistic markers using SHAP (S34; PubMed, Stage 3)",(Stage 3 file),include (sought for full text),assessed,included,core,Y,"Stage 3 PubMed record-level file: sought, read in full text and included as core study S34"
+1018,1,X as a Mirror for Mental Health: The Role of AI in Analyzing Tweets for Depression (S35; first-pass screening exclusion re-examined),Excluded at first-pass screening (title and abstract),included after full-text reading,assessed,included,core,Y,Identified by the retrospective verification flag of the first-pass exclusions; full text read and the three criteria met; included as core study S35 (formerly EX0985)
+1014,1,AutDepVizer System for Visualizing Autism and Depression Data from Social Media in Saudi Arabia (SP08; first-pass screening exclusion re-examined),Excluded at first-pass screening (title and abstract),included after full-text reading,assessed,included,supporting,Y,"Identified by the retrospective verification flag of the first-pass exclusions; full text read; Arabic posts on depression analysed by topic modelling without classification of individuals, the same status as SP04; included as supporting document SP08 (formerly EX0981)"
