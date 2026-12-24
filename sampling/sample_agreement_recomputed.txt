@@ -8,4 +8,4 @@ Check 1 (60 records)
 
 Check 2 (89 records)
   first round x reviewer: Include-Include 23; Include-Exclude 6; Exclude-Include 2; Exclude-Exclude 58
-  observed agreement 81/89 = 0.910; Cohen's kappa = 0.788 (0.776 without No. 14 and No. 15)
+  observed agreement 81/89 = 0.910; Cohen's kappa = 0.788
